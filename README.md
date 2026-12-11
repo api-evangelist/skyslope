@@ -72,7 +72,7 @@ SkySlope is a real estate transaction management and digital forms platform used
 
 Everything profiled for SkySlope is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/skyslope/](https://apis.io/providers/skyslope/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (69)
 
 - [SkySlope Transaction Management API (BETA)](https://apis.io/apis/skyslope/skyslope-transaction-management-api/) — SkySlope's broader enterprise Transaction Management API, positioned for brokerages to query, extract, and build on top of their SkySlope transaction data…
 - [SkySlope Agents, Listings API](https://apis.io/apis/skyslope/skyslope-agents-listings-api/) — The Agents, Listings API from SkySlope — 1 operation(s) for agents, listings.
@@ -89,6 +89,60 @@ Everything profiled for SkySlope is published on APIs.io rather than in this rep
 - [SkySlope Templates API](https://apis.io/apis/skyslope/skyslope-templates-api/) — The Templates API from SkySlope — 1 operation(s) for templates.
 - [SkySlope Users API](https://apis.io/apis/skyslope/skyslope-users-api/) — The Users API from SkySlope — 4 operation(s) for users.
 - [SkySlope Webhooks API](https://apis.io/apis/skyslope/skyslope-webhooks-api/) — The Webhooks API from SkySlope — 1 operation(s) for webhooks.
+- [SkySlope Bulk Export API](https://apis.io/apis/skyslope/skyslope-bulk-export-api/) — ## Overview The Bulk Export endpoint provides high-performance streaming access to all sales and listings data. Unlike standard endpoints that return…
+- [SkySlope Checklists API](https://apis.io/apis/skyslope/skyslope-checklists-api/) — The checklist type determines which fields are available. A checklist type belongs to an office and can only be used for a sale or a listing - not both.…
+- [SkySlope Earnest money deposit API](https://apis.io/apis/skyslope/skyslope-earnest-money-deposit-api/) — A sale can have earnest money deposit associated with it.
+- [SkySlope Listing Agents API](https://apis.io/apis/skyslope/skyslope-listing-agents-api/) — Each listing has one and only one primary agent assigned to it. If you want to assign co agents, look at **Listing Co Agents**.
+- [SkySlope Listing Checklist Types API](https://apis.io/apis/skyslope/skyslope-listing-checklist-types-api/) — A listing must have one checklist type. The checklist type determines which fields are available. The listing's office determines which checklist types are…
+- [SkySlope Listing Co Agents API](https://apis.io/apis/skyslope/skyslope-listing-co-agents-api/) — A listing can have from zero up to 5 co agents assigned. If you want to update the primary agent assigned, see **Listing Agents**.
+- [SkySlope Listing Commission Referral API](https://apis.io/apis/skyslope/skyslope-listing-commission-referral-api/) — A listing can have commission referral data associated to it.
+- [SkySlope Listing Commissions API](https://apis.io/apis/skyslope/skyslope-listing-commissions-api/) — A listing can have commission data associated to it. Be sure to get the `addCommissionsToListingForm` before adding and the `updateListingCommissionsForm`…
+- [SkySlope Listing Contacts API](https://apis.io/apis/skyslope/skyslope-listing-contacts-api/) — A listing can have several different contacts associated with it: up to 5 seller contacts, one home warranty contact, and one miscellaneous contact. Be sure…
+- [SkySlope Listing custom fields API](https://apis.io/apis/skyslope/skyslope-listing-custom-fields-api/) — Custom fields for a listing.
+- [SkySlope Listing Documents API](https://apis.io/apis/skyslope/skyslope-listing-documents-api/) — Documents can be associated with a listing.
+- [SkySlope Listing Offices API](https://apis.io/apis/skyslope/skyslope-listing-offices-api/) — A listing can belong to an office or the ALL office if not assigned to an office. The office determines which checklist types are available to it and which…
+- [SkySlope Listing Properties API](https://apis.io/apis/skyslope/skyslope-listing-properties-api/) — Each listing has a property with the address and other data related to the physical property that is being listed. Be sure to get the…
+- [SkySlope Listing Referring Agents API](https://apis.io/apis/skyslope/skyslope-listing-referring-agents-api/) — A listing can have one referring agent.
+- [SkySlope Listing Stage API](https://apis.io/apis/skyslope/skyslope-listing-stage-api/) — A listing can have a stage specified
+- [SkySlope Listing Tiered Commissions API](https://apis.io/apis/skyslope/skyslope-listing-tiered-commissions-api/) — Tiered (two-tier) commission endpoints for listings. Tiered and flat commissions are mutually exclusive. `isTieredCommission` is true when the listing has…
+- [SkySlope Listing Transaction Coordinators API](https://apis.io/apis/skyslope/skyslope-listing-transaction-coordinators-api/) — Manage transaction coordinators assigned to a listing.
+- [SkySlope Listings API](https://apis.io/apis/skyslope/skyslope-listings-api/) — ## Overview A Listing represents a property being sold by the owner (seller side), before entering into contract with a buyer. Listings are the foundation…
+- [SkySlope Offices API](https://apis.io/apis/skyslope/skyslope-offices-api/) — Every listing or sale belongs to an office. Offices determine which checklist types can be used for a sale or listing. Not all offices are available to all…
+- [SkySlope Sale Additional Commissions Information Log API](https://apis.io/apis/skyslope/skyslope-sale-additional-commissions-information-log-api/) — A sale can have additional commission information data associated to it.
+- [SkySlope Sale Agents API](https://apis.io/apis/skyslope/skyslope-sale-agents-api/) — Each sale has one and only one primary agent assigned to it. If you want to assign co agents, look at **Sale Co Agents**.
+- [SkySlope Sale CDA document data API](https://apis.io/apis/skyslope/skyslope-sale-cda-document-data-api/) — CDA (Commission Disbursement Authorization) document data for a Sale.
+- [SkySlope Sale Checklist Types API](https://apis.io/apis/skyslope/skyslope-sale-checklist-types-api/) — A sale must have one checklist type. The checklist type determines which fields are available. The sale's office determines which checklist types are…
+- [SkySlope Sale Co Agents API](https://apis.io/apis/skyslope/skyslope-sale-co-agents-api/) — A sale can have from zero up to 5 co agents assigned. If you want to update the primary agent assigned, see **Sale Agents**.
+- [SkySlope Sale Commission Breakdowns API](https://apis.io/apis/skyslope/skyslope-sale-commission-breakdowns-api/) — Sale Commission Breakdowns describe how the commissions on a Sale are broken down. This may include payments to 3rd parties such as Transaction…
+- [SkySlope Sale Commission Referral API](https://apis.io/apis/skyslope/skyslope-sale-commission-referral-api/) — A sale can have commission referral data associated to it. Be sure to get the `commissionReferralForm` before adding or patching commission referral data…
+- [SkySlope Sale Commission Splits API](https://apis.io/apis/skyslope/skyslope-sale-commission-splits-api/) — Sale Commission Splits describe how the Sales Commission is broken down between the primary Agent on the Sale and the Co-Agents on the sale.
+- [SkySlope Sale Commissions API](https://apis.io/apis/skyslope/skyslope-sale-commissions-api/) — A sale can have commission data associated to it. Be sure to get the `addCommissionsToSaleForm` before adding and the `updateSaleCommissionsForm` before…
+- [SkySlope Sale Contacts API](https://apis.io/apis/skyslope/skyslope-sale-contacts-api/) — A sale can have several different contacts associated with it. Be sure to get the `updateSaleContactForm` before updating a contact since some fields can be…
+- [SkySlope Sale custom fields API](https://apis.io/apis/skyslope/skyslope-sale-custom-fields-api/) — Custom fields for a sale.
+- [SkySlope Sale Documents API](https://apis.io/apis/skyslope/skyslope-sale-documents-api/) — Documents can be associated with a sale.
+- [SkySlope Sale Offices API](https://apis.io/apis/skyslope/skyslope-sale-offices-api/) — A sale can belong to an office or the ALL office if not assigned to an office. The office determines which checklist types are available to it and which…
+- [SkySlope Sale Properties API](https://apis.io/apis/skyslope/skyslope-sale-properties-api/) — Each sale has a property with the address and other data related to the physical property that is being listed. Be sure to get the `updateSalePropertyForm`…
+- [SkySlope Sale Referring Agents API](https://apis.io/apis/skyslope/skyslope-sale-referring-agents-api/) — A Sale can have one referring agent.
+- [SkySlope Sale Stage API](https://apis.io/apis/skyslope/skyslope-sale-stage-api/) — A sale can have a stage specified
+- [SkySlope Sale Tiered Commissions API](https://apis.io/apis/skyslope/skyslope-sale-tiered-commissions-api/) — Tiered (two-tier) commission endpoints for sales. Tiered and flat commissions are mutually exclusive. The response includes the stored…
+- [SkySlope Sale Transaction Coordinators API](https://apis.io/apis/skyslope/skyslope-sale-transaction-coordinators-api/) — Manage transaction coordinators assigned to a sale.
+- [SkySlope Sales API](https://apis.io/apis/skyslope/skyslope-sales-api/) — ## Overview A Sale represents a real estate transaction that is under contract or completed. Sales can represent either buyer-side or seller-side…
+- [SkySlope Stages API](https://apis.io/apis/skyslope/skyslope-stages-api/) — Stage determines the phase of sale or a listing
+- [SkySlope Subscriber Resources API](https://apis.io/apis/skyslope/skyslope-subscriber-resources-api/) — Subscriber resources include the users and transaction types that are available to a broker. WARNING: This endpoint is deprecated. Please use the **Users**…
+- [SkySlope Terminology API](https://apis.io/apis/skyslope/skyslope-terminology-api/) — Machine-readable terminology reference. Returns the stable code -> display label mapping for your resolved context so you can render the correct terms (US…
+- [SkySlope V2 Listing Commissions API](https://apis.io/apis/skyslope/skyslope-v2-listing-commissions-api/) — V2 listing commission endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Listing Contacts API](https://apis.io/apis/skyslope/skyslope-v2-listing-contacts-api/) — V2 listing contact endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Listing Properties API](https://apis.io/apis/skyslope/skyslope-v2-listing-properties-api/) — V2 listing property endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Listing Referring Agents API](https://apis.io/apis/skyslope/skyslope-v2-listing-referring-agents-api/) — V2 listing referring agent endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Listing Tiered Commissions API](https://apis.io/apis/skyslope/skyslope-v2-listing-tiered-commissions-api/) — V2 tiered (two-tier) commission endpoints for listings.
+- [SkySlope V2 Listings API](https://apis.io/apis/skyslope/skyslope-v2-listings-api/) — V2 listing endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Sale Commissions API](https://apis.io/apis/skyslope/skyslope-v2-sale-commissions-api/) — V2 sale commission endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Sale Contacts API](https://apis.io/apis/skyslope/skyslope-v2-sale-contacts-api/) — V2 sale contact endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Sale Properties API](https://apis.io/apis/skyslope/skyslope-v2-sale-properties-api/) — V2 sale property endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Sale Referring Agents API](https://apis.io/apis/skyslope/skyslope-v2-sale-referring-agents-api/) — V2 sale referring agent endpoints using MongoDB-backed managed fields.
+- [SkySlope V2 Sale Tiered Commissions API](https://apis.io/apis/skyslope/skyslope-v2-sale-tiered-commissions-api/) — V2 tiered (two-tier) commission endpoints for sales.
+- [SkySlope V2 Sales API](https://apis.io/apis/skyslope/skyslope-v2-sales-api/) — V2 sale endpoints using MongoDB-backed managed fields.
+- [SkySlope Property Types API](https://apis.io/apis/skyslope/skyslope-property-types-api/) — The property type indicates the type of property (residential, commerical, etc.). Subtype indicates a specific type of property type. There are separate…
 
 ### Published properties
 
@@ -98,7 +152,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Skyslope Agentic Access](https://apis.io/agentic-access/skyslope/skyslope-agentic-access/)
+- [SkySlope Agentic Access](https://apis.io/agentic-access/skyslope/skyslope-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [RESOOffer](https://apis.io/schemas/skyslope/skyslope-resooffer/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Skyslope Context](https://apis.io/jsonld/skyslope/skyslope-context/)
 
 #### Collections (14)
 
@@ -119,29 +185,49 @@ Postman and Open Collection request collections.
 - [SkySlope Partnership API Reference Agents, Listings Users API](https://apis.io/collections/skyslope/open-skyslope-users-api/)
 - [SkySlope Partnership API Reference Agents, Listings Webhooks API](https://apis.io/collections/skyslope/open-skyslope-webhooks-api/)
 
-#### Security (1)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SkySlope Agents Listings Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-agents-listings-api-certification-overlay/)
+- [SkySlope Buyer Agreements Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-buyer-agreements-api-certification-overlay/)
+- [SkySlope Files Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-files-api-certification-overlay/)
+- [SkySlope Forms Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-forms-api-certification-overlay/)
+- [SkySlope Libraries Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-libraries-api-certification-overlay/)
+- [SkySlope Offers Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-offers-api-certification-overlay/)
+- [SkySlope Templates Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-templates-api-certification-overlay/)
+- [SkySlope Users Api Certification Overlay](https://apis.io/overlays/skyslope/skyslope-users-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SkySlope API Rules](https://apis.io/rules/skyslope/skyslope-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Skyslope Domain Security](https://apis.io/security/skyslope/skyslope-domain-security/)
+- [SkySlope Authentication](https://apis.io/security/skyslope/skyslope-authentication/)
+- [SkySlope Domain Security](https://apis.io/security/skyslope/skyslope-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Skyslope Plans Pricing](https://apis.io/plans/skyslope/skyslope-plans-pricing/)
+- [SkySlope Plans Pricing](https://apis.io/plans/skyslope/skyslope-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Skyslope Rate Limits](https://apis.io/rate-limits/skyslope/skyslope-rate-limits/)
+- [SkySlope Rate Limits](https://apis.io/rate-limits/skyslope/skyslope-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Skyslope Finops](https://apis.io/finops/skyslope/skyslope-finops/)
+- [SkySlope Finops](https://apis.io/finops/skyslope/skyslope-finops/)
 
 ## Where to find this API
 
@@ -149,21 +235,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://skyslope.com)
 - [Documentation](https://forms.skyslope.com/partner/api/docs)
+- [Getting started](https://skyslope.com/product/whats-new-in-books-deal-setup-exports-more/)
+- [Pricing](https://skyslope.com/pricing/)
+- [Support](https://support.skyslope.com/support/home)
+- [Blog](https://skyslope.com/blog/?category=press-release)
+- [Terms of service](https://skyslope.com/terms-conditions/)
+- [Privacy policy](https://skyslope.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 22.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 48.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 52.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 20.4** — agent-aware
+**Agent readiness 23.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,15 +271,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/skyslope/](https://apis.io/providers/skyslope/).
 
