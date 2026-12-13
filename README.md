@@ -154,11 +154,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [SkySlope Agentic Access](https://apis.io/agentic-access/skyslope/skyslope-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (121)
 
 The data models the API reads and writes.
 
-- [RESOOffer](https://apis.io/schemas/skyslope/skyslope-resooffer/)
+- [AddAdditionalCommissionInformationLogToSaleForm](https://apis.io/schemas/skyslope/skyslope-add-additional-commission-information-log-to-sale-form/)
+- [AddCommissionReferralToListingForm](https://apis.io/schemas/skyslope/skyslope-add-commission-referral-to-listing-form/)
+- [AddCommissionReferralToSaleForm](https://apis.io/schemas/skyslope/skyslope-add-commission-referral-to-sale-form/)
+- [AddCommissionToListingForm](https://apis.io/schemas/skyslope/skyslope-add-commission-to-listing-form/)
+- [AddCommissionsToSaleForm](https://apis.io/schemas/skyslope/skyslope-add-commissions-to-sale-form/)
+- [AddDocumentToListingForm](https://apis.io/schemas/skyslope/skyslope-add-document-to-listing-form/)
+- [AddDocumentToSaleForm](https://apis.io/schemas/skyslope/skyslope-add-document-to-sale-form/)
+- [AddListingTransactionCoordinatorForm](https://apis.io/schemas/skyslope/skyslope-add-listing-transaction-coordinator-form/)
+- [AddReferringAgentToListingForm](https://apis.io/schemas/skyslope/skyslope-add-referring-agent-to-listing-form/)
+- [BulkExportStreamingResponse](https://apis.io/schemas/skyslope/skyslope-bulk-export-streaming-response/)
+- [ConvertListingToSaleForm](https://apis.io/schemas/skyslope/skyslope-convert-listing-to-sale-form/)
+- [CopyChecklistsForm](https://apis.io/schemas/skyslope/skyslope-copy-checklists-form/)
+- [CreateOfficeForm](https://apis.io/schemas/skyslope/skyslope-create-office-form/)
+- [DirectoryContactForm](https://apis.io/schemas/skyslope/skyslope-directory-contact-form/)
+- [EditCommissionLogForm](https://apis.io/schemas/skyslope/skyslope-edit-commission-log-form/)
+- [LinkedResponseOfAddAdditionalCommissionInformationLogToSaleResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-additional-commission-information-log-to-sale-response/)
+- [LinkedResponseOfAddCommissionReferralToListing](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-commission-referral-to-listing/)
+- [LinkedResponseOfAddCommissionReferralToSale](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-commission-referral-to-sale/)
+- [LinkedResponseOfAddCommissionToListingResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-commission-to-listing-response/)
+- [LinkedResponseOfAddDocumentToListingChecklistItemResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-document-to-listing-checklist-item-response/)
+- [LinkedResponseOfAddDocumentToListingResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-document-to-listing-response/)
+- [LinkedResponseOfAddDocumentToSaleResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-document-to-sale-response/)
+- [LinkedResponseOfAddMiscellaneousContactToListingResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-miscellaneous-contact-to-listing-response/)
+- [LinkedResponseOfAddMiscellaneousContactToSaleResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-miscellaneous-contact-to-sale-response/)
+- [LinkedResponseOfAddOtherSideAgentContactToSaleResponse](https://apis.io/schemas/skyslope/skyslope-linked-response-of-add-other-side-agent-contact-to-sale-response/)
+- …and 96 more published on APIs.io
 
 #### JSON-LD (1)
 
